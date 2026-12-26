@@ -1,70 +1,28 @@
-# 🏎️ CAR-GAME - Unity 3D Racing Game
+# CAR GAME: Dead Man Tell No Tale
 
-**CAR-GAME** is a simple yet engaging 3D car game prototype developed using **Unity**. The project simulates a player-controlled car that drives through an obstacle-filled environment, focusing on realistic controls, physics-based movement, and a fun driving experience.
+> The web page for a Unity WebGL car game.
 
-This project serves as a great starting point for learning game mechanics, physics, and mobile input handling in Unity.
+This repository holds the browser page and loading-screen files for the game. The Unity `Build` folder with the game data is not included, so the page cannot start the game by itself.
 
-## 🎮 Features
+## Files
 
-- 🚗 Player-controlled car with acceleration, steering, and braking
-- 🧱 Obstacles and environmental elements
-- 📱 Mobile joystick support for Android devices
-- 🎯 Designed for lightweight gameplay and quick prototyping
-- 🎮 Game-ready build for Android
+- `index.html` - page that loads the Unity WebGL player
+- `TemplateData/` - Unity loading-screen styles and images
 
-## 🛠️ Built With
+## Getting started
 
-- **Unity Engine** (2021 or later)
-- **C#** – Core game logic and scripts
-- **Unity Input System / On-Screen Joystick**
-- **Basic 3D assets** for environment and vehicle
+```bash
+git clone https://github.com/DURKESH-KUMAR/CAR-GAME.git
+cd CAR-GAME
+```
 
-## 📂 Project Overview
+1. Export the game from Unity for **WebGL** and copy its `Build` folder next to `index.html`. The file names must match those in `index.html`.
+2. Serve the folder locally, because browsers block WebGL builds opened as plain files:
+   ```bash
+   python -m http.server 8000
+   ```
+3. Open `http://localhost:8000`.
 
-The game allows the player to control a car using either keyboard input (for PC) or a virtual joystick (for Android). The goal is to drive safely while avoiding obstacles and staying within bounds.
+## Author
 
-### 🎮 Controls
-
-**PC:**
-- `W` / `Up Arrow`: Accelerate  
-- `S` / `Down Arrow`: Brake/Reverse  
-- `A` / `Left Arrow`: Turn Left  
-- `D` / `Right Arrow`: Turn Right  
-
-**Android:**
-- On-screen joystick for movement
-
-## 📱 How to Build for Android
-
-1. Open the project in Unity.
-2. Go to `File > Build Settings`.
-3. Select `Android` as the platform and click **Switch Platform**.
-4. Connect your Android device and enable USB debugging.
-5. Click **Build and Run**.
-
-## 📁 Key Files and Scripts
-
-- `CarController.cs`: Handles car movement and physics.
-- `JoystickController.cs`: Processes mobile input.
-- `GameManager.cs`: (Optional) Game logic and scoring (if added).
-- Prefabs: Player car and environment assets.
-
-
-## 🚀 Future Scope
-
-- Add racing mechanics with laps and timers
-- Include other AI vehicles for traffic simulation
-- Create checkpoints, levels, or endless mode
-- Add sound effects and background music
-- Integrate scoring and game over UI
-
-## 🤝 Contributors
-
-- **Durkesh Kumar** – Developer  
-- Special thanks to open-source Unity communities and asset creators.
-
-## 🔗 GitHub Repository
-
-[https://github.com/DURKESH-KUMAR/CAR-GAME.git](https://github.com/DURKESH-KUMAR/CAR-GAME.git)
-
----
+**Durkesh Kumar S** - [GitHub](https://github.com/DURKESH-KUMAR) | [LinkedIn](https://www.linkedin.com/in/durkeshkumar)
